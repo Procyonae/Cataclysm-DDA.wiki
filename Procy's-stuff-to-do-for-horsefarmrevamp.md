@@ -6,7 +6,7 @@
 * Remove jump construction
 * Feeders push items out
 * Diag dividers need sorting
-* Fence overmap error* 
+* Fence overmap error
 * Readd gates to d_UL etc
 * Readd item spawns to house
 * Vehicle spawns
