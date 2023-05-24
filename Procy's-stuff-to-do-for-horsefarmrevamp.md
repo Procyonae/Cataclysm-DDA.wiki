@@ -22,3 +22,4 @@
 * Try to prevent instant turns
 * Palette simplification, normalise rooves etc
 * Sort out bad naming (nested especially)
+* Normalise isherwood variant
