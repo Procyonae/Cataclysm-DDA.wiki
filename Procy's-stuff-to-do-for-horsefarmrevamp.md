@@ -3,7 +3,7 @@
 - [ ] Chicken coop
 - [ ] Garden
 - [ ] Add dividers to L tiles
-- [ ] Remove jump construction
+- [x] Remove jump construction
 - [ ] Feeders push items out
 - [ ] Diag dividers need sorting
 - [ ] Fence overmap error
