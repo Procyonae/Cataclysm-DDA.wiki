@@ -22,5 +22,6 @@
 * Try to prevent instant turns
 * Palette simplification, normalise rooves etc
 * Sort out bad naming (nested especially)
+* Shrink unnecessarily large nests
 * Normalise isherwood variant
 * Check check_for_locations_area when finished
