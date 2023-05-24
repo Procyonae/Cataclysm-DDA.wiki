@@ -23,3 +23,4 @@
 * Palette simplification, normalise rooves etc
 * Sort out bad naming (nested especially)
 * Normalise isherwood variant
+* Check check_for_locations_area when finished
