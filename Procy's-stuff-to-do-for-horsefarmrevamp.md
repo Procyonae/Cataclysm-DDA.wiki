@@ -3,7 +3,6 @@
 * Chicken coop
 * Garden
 * Add dividers to L tiles
-* Make show jumps have a pocket for poles the same way flagpoles work?
 * Diag dividers need sorting
 * Fence overmap error
 * Readd gates to d_UL etc
@@ -17,6 +16,5 @@
 * Palette simplification, normalise rooves etc
 * Sort out bad naming (nested especially)
 * Organise maps/nests into appropriate files
-* Shrink unnecessarily large nests
 * Normalise isherwood variant
 * Check check_for_locations_area when finished
