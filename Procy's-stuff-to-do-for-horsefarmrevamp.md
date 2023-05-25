@@ -1,18 +1,17 @@
 * Large/fancy stables varient
 * Fix tree phase CTD
-* Chicken coop
+* Do something with the chicken coop?
 * Garden
 * Add dividers to L tiles
 * Diag dividers need sorting
 * Fence overmap error
 * Readd gates to d_UL etc
 * Readd item spawns to house
-* Vehicle spawns
 * Horse spawns
 * Workaround for inner_to_outer band-aid?
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
 * Riding vest
-* House parking/garage
+* Garage?
 * Palette simplification, normalise rooves etc
 * Sort out bad naming (nested especially)
 * Organise maps/nests into appropriate files
