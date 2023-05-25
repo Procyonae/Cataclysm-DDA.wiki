@@ -3,7 +3,7 @@
 * Chicken coop
 * Garden
 * Add dividers to L tiles
-* Feeders push items out
+* Make show jumps have a pocket for poles the same way flagpoles work?
 * Diag dividers need sorting
 * Fence overmap error
 * Readd gates to d_UL etc
