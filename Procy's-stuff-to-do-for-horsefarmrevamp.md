@@ -6,7 +6,6 @@
 * Diag dividers need sorting
 * Fence overmap error
 * Readd gates to d_UL etc
-* Readd item spawns to house
 * Horse spawns
 * Workaround for inner_to_outer band-aid?
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
