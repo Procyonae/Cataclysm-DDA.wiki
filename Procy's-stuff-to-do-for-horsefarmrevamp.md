@@ -1,6 +1,6 @@
 * Add a few paddocks/forest to entrance tiles so they stick out less and so min size gen still always has a couple of paddocks
 * Add dividers to L tiles
-* Diag dividers need sorting
+* Diag dividers need sorting (Make 23x23?)
 * Make trailhead stick out more
 * Readd gates to d_UL etc
 * Conditional gates
