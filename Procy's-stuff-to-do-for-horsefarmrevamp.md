@@ -4,8 +4,6 @@
 * Readd gates to d_UL etc
 * Conditional gates
 * Horse spawns
-* Spawn pond nest for a non decorative version
-* Pond spawn to special_1
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
 * Riding vest
 * Palette simplification, normalise rooves etc
