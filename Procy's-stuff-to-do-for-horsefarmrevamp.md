@@ -1,3 +1,4 @@
+* Remove pointless place monster/vehicles nests (what were I thinking)
 * Make trailhead stick out more
 * Horse spawns
 * Pond creature spawns
