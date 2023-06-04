@@ -1,4 +1,5 @@
 Horsefarmrevamp
+* Riding vest
 * Large/fancy stables variant
 * Garden
 * More farm house variants
