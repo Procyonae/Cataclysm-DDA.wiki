@@ -1,7 +1,6 @@
 * Make trailhead stick out more
 * Horse spawns
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
-* Riding vest
 * Palette simplification, normalise rooves etc
 * Sort out bad naming (nested especially)
 * Organise maps/nests into appropriate files
