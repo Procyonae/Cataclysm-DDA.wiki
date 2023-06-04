@@ -1,4 +1,3 @@
-* Make all paddock_end maps neighbour based to cut on lines?
 * Make trailhead stick out more
 * Readd gates to d_UL etc
 * Conditional gates
