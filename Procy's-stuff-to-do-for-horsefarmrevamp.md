@@ -1,6 +1,4 @@
 * Make trailhead stick out more
-* Readd gates to d_UL etc
-* Conditional gates
 * Horse spawns
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
 * Riding vest
