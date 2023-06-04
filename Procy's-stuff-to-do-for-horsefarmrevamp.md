@@ -1,5 +1,6 @@
 * Make trailhead stick out more
 * Horse spawns
+* Pond creature spawns
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
 * Riding vest
 * Palette simplification, normalise rooves etc
