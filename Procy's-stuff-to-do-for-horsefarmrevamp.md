@@ -1,5 +1,4 @@
 * Add new items spawns
-* Remove unused road connections from entrance tiles
 * Make trailhead stick out more
 * Check misc riding items with https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/GAME_BALANCE.md
 * Palette simplification, normalise rooves etc
