@@ -1,6 +1,4 @@
-* Add new items spawns
 * Palette simplification, normalise rooves etc
-* Normalise items etc in Isherwood variant
 * Check check_for_locations_area when finished
 * Road tile to deal with this kind of spawn
 
